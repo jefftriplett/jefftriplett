@@ -21,11 +21,11 @@ Python, Django, GitHub Actions, Docker, Jekyll,  - Consultant/Partner [REVSYS][]
 ## Recent Django News
 
 <!--START_SECTION:news-->
+* [Issue 369: 2027 DSF Board Election Results](https:&#x2F;&#x2F;django-news.com&#x2F;archive&#x2F;issue-369-2027-dsf-board-election-results&#x2F;)
 * [Issue 368: AI policy DEP &amp; PSF Survey 2026](https:&#x2F;&#x2F;django-news.com&#x2F;archive&#x2F;issue-368-ai-policy-dep-psf-survey-2026&#x2F;)
 * [Issue 367: DSF Board Election Voting Is Open](https:&#x2F;&#x2F;django-news.com&#x2F;archive&#x2F;issue-367-dsf-board-election-voting-is-open&#x2F;)
 * [Issue 366: Meet the DSF&#39;s First Executive Director](https:&#x2F;&#x2F;django-news.com&#x2F;archive&#x2F;issue-366-meet-the-dsfs-first-executive-director&#x2F;)
 * [Issue 365: PostgreSQL 19 Ships and Black Friday Deals](https:&#x2F;&#x2F;django-news.com&#x2F;archive&#x2F;issue-365-postgresql-19-ships-and-black-friday&#x2F;)
-* [Issue 364: 2027 DSF Board Nominations](https:&#x2F;&#x2F;django-news.com&#x2F;archive&#x2F;issue-364-2027-dsf-board-nominations&#x2F;)
 <!--END_SECTION:news-->
 
 <hr>
